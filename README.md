@@ -6,23 +6,31 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="LaTeX source on the left, live two-column IEEE preview on the right" width="820">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+    <img src="docs/screenshot-light.png" alt="Outline on the left, LaTeX source in the middle, live two-column IEEE preview on the right" width="820">
+  </picture>
 </p>
 
 ## Quick start
 
 Download the repository and double-click `index.html`. That's it.
 
-The template, bibliography and example figure are embedded in the page, so the file works on its own in Chrome, Edge, Firefox or Safari, with Wi-Fi off.
+The template, bibliography and example figure are embedded in the page, so the file works on its own, with Wi-Fi off.
 
 ## Features
 
 - **Live preview**: a paginated, two-column `ieeeconf` page that updates as you type
-- **Math, figures, tables, footnotes and cross-references** rendered in the browser
+- **Autocomplete** for commands, environments, and your own `\ref` labels and `\cite` keys
+- **Outline and checks**: jump between sections; undefined references and missing citations are listed as you write
+- **Insert toolbar**: headings, math, lists, figures, tables, citations and a symbol palette
+- **Find and replace**, syntax colours, and source ↔ preview sync
 - **BibTeX**: add entries under *Add Bib* and they are formatted in IEEE style
-- **Your files stay local**: load a `.tex`, `.bib`, images or a whole folder; save back to disk with `Ctrl/Cmd + S`
+- **Your files stay local**: load a `.tex`, `.bib`, images or a whole folder; save with `Ctrl/Cmd + S`; unsaved drafts are restored on the next visit
 - **PDF export** through the browser's print dialog
 - **Dark theme** and a distraction-free *Room* mode
+
+Press **?** in the status bar for the keyboard shortcuts.
 
 ## Files
 
@@ -49,5 +57,6 @@ Or upload the folder to Overleaf or PaperPlaza.
 
 ## Notes
 
-- Saving in place needs Chrome or Edge. Other browsers save as a download.
+- Tested in Chrome. Saving in place needs Chrome or Edge; other browsers save as a download.
 - Nothing is uploaded. The page makes no network requests.
+- Drafts are kept in the browser's local storage and do not include figures.
